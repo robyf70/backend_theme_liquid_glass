@@ -64,6 +64,20 @@
     border-radius: $radius-sm;
 }
 
+// Odoo caps the form at $o-form-renderer-max-width (2600px): past that width
+// (zoomed out, wide screens) the glass panel stopped and left the right side empty.
+.o_form_view .o_form_renderer {
+    max-width: none;
+}
+
+// ...and the sheet at $o-form-view-sheet-max-width (1400px), so all the extra width
+// went to the chatter / attachment preview beside it. Lifted, Odoo's own flex-grow
+// (sheet 2 : chatter 1) shares it.
+.o_form_view .o_form_sheet_bg:has(+ .o-mail-Form-chatter.o-aside),
+.o_form_view .o_form_sheet_bg:has(+ .o_attachment_preview) {
+    max-width: none;
+}
+
 .form-control {
     border: $glass-border !important;
     @include text-white-color;
