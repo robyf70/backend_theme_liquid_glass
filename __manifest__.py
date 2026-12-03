@@ -21,7 +21,7 @@
 #############################################################################
 {
     'name': 'Liquid Glass Backend Theme',
-    'version': '19.0.1.3.1',
+    'version': '19.0.1.3.2',
     'category': 'Theme/Backend',
     'summary': 'Modern glassmorphism backend theme for Odoo',
     'description': """
@@ -54,6 +54,7 @@
             'backend_theme_liquid_glass/static/src/js/scheme_field.js',
             'backend_theme_liquid_glass/static/src/xml/scheme_field.xml',
             'backend_theme_liquid_glass/static/src/xml/apps_sidebar.xml',
+            'backend_theme_liquid_glass/static/src/xml/kanban_ghosts.xml',
         ],
         'web.assets_backend_lazy': [
             'backend_theme_liquid_glass/static/src/js/canvas_text.js',
